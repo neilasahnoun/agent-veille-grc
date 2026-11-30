@@ -310,9 +310,9 @@
   "RSS-CNIL-e0150b4606": {
     "id": "RSS-CNIL-e0150b4606",
     "url": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
-    "empreinte": "c760f2e62d22fa557c201507710b93f64eb3215011b951d638419c8b6636d6f0",
-    "vu_le": "2026-11-20T14:03:55.412Z",
-    "version": 1
+    "empreinte": "049582a0755f52db77e8daefc1fb2b2a90f3e906e0d692d63fbab6c183a17e75",
+    "vu_le": "2026-11-30T16:58:22.415Z",
+    "version": 2
   },
   "PAGE-ASSEMBLENATIONALE-9e33f93f5b": {
     "id": "PAGE-ASSEMBLENATIONALE-9e33f93f5b",
@@ -389,6 +389,13 @@
     "url": "http://www.senat.fr/leg/pjl26-192.html",
     "empreinte": "76672cec7fd60a27da42372625467f8e60e23465365b91ab116b6dbf5a590d2c",
     "vu_le": "2026-11-28T14:14:39.965Z",
+    "version": 1
+  },
+  "RSS-CERTFRANSSI-dc63a27569": {
+    "id": "RSS-CERTFRANSSI-dc63a27569",
+    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+    "empreinte": "b664068b1242c30faec9d89431a25ad9c70b9530cb1c6ae828fc6bbbd3f7f8bd",
+    "vu_le": "2026-11-30T16:58:22.415Z",
     "version": 1
   }
 }
