@@ -397,5 +397,12 @@
     "empreinte": "b664068b1242c30faec9d89431a25ad9c70b9530cb1c6ae828fc6bbbd3f7f8bd",
     "vu_le": "2026-11-30T16:58:22.415Z",
     "version": 1
+  },
+  "RSS-SNAT-4537339d19": {
+    "id": "RSS-SNAT-4537339d19",
+    "url": "http://www.senat.fr/leg/ppl26-191.html",
+    "empreinte": "5a388b0d0580f2512b3cf82cecde3dc78f05d9694e467b6d74e81390b53a4180",
+    "vu_le": "2026-12-01T23:55:24.071Z",
+    "version": 1
   }
 }
