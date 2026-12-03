@@ -404,5 +404,12 @@
     "empreinte": "5a388b0d0580f2512b3cf82cecde3dc78f05d9694e467b6d74e81390b53a4180",
     "vu_le": "2026-12-01T23:55:24.071Z",
     "version": 1
+  },
+  "LF-JORFTEXT000055168068_01-01-2999": {
+    "id": "LF-JORFTEXT000055168068_01-01-2999",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168068_01-01-2999",
+    "empreinte": "9a62c6cbf8ff3b472f46201498d6bbfe224e48fc301a97b28cfc8f114f8769d4",
+    "vu_le": "2026-12-03T05:05:26.330Z",
+    "version": 1
   }
 }
