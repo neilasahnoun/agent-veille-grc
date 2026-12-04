@@ -411,5 +411,19 @@
     "empreinte": "9a62c6cbf8ff3b472f46201498d6bbfe224e48fc301a97b28cfc8f114f8769d4",
     "vu_le": "2026-12-03T05:05:26.330Z",
     "version": 1
+  },
+  "RSS-CNIL-d88cbc309c": {
+    "id": "RSS-CNIL-d88cbc309c",
+    "url": "https://www.cnil.fr/fr/air2026",
+    "empreinte": "f55e805e35f1a1e8edf334e99770018dde0d2a10d7456eb4d6a50859d7a43747",
+    "vu_le": "2026-12-04T05:59:13.450Z",
+    "version": 1
+  },
+  "RSS-CERTFRANSSI-354e35f682": {
+    "id": "RSS-CERTFRANSSI-354e35f682",
+    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+    "empreinte": "b9e2640aaf76b393776ddf0c11329c76638a15be5494f3a4fbd0214f1d200845",
+    "vu_le": "2026-12-04T05:59:13.450Z",
+    "version": 1
   }
 }
