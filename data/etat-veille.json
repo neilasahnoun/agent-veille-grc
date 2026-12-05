@@ -425,5 +425,19 @@
     "empreinte": "b9e2640aaf76b393776ddf0c11329c76638a15be5494f3a4fbd0214f1d200845",
     "vu_le": "2026-12-04T05:59:13.450Z",
     "version": 1
+  },
+  "RSS-CNIL-c4bce13ae5": {
+    "id": "RSS-CNIL-c4bce13ae5",
+    "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+    "empreinte": "87ba9e474bda5251c40a420c043928df4e695e8386f28b2dee6c8e077b692481",
+    "vu_le": "2026-12-05T14:24:57.804Z",
+    "version": 1
+  },
+  "RSS-SNAT-b40a2d862f": {
+    "id": "RSS-SNAT-b40a2d862f",
+    "url": "http://www.senat.fr/leg/ppl26-237.html",
+    "empreinte": "90483a7b5cfd73717aa90a5b059aff818d5836eab4e6188a93bc663e1b04aa3e",
+    "vu_le": "2026-12-05T14:24:57.804Z",
+    "version": 1
   }
 }
