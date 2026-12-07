@@ -439,5 +439,12 @@
     "empreinte": "90483a7b5cfd73717aa90a5b059aff818d5836eab4e6188a93bc663e1b04aa3e",
     "vu_le": "2026-12-05T14:24:57.804Z",
     "version": 1
+  },
+  "RSS-CERTFRANSSI-a5e0938c67": {
+    "id": "RSS-CERTFRANSSI-a5e0938c67",
+    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+    "empreinte": "60956aeb0777e4decaee126f932f4dc591df03110e8e4e57f013ea01085a279f",
+    "vu_le": "2026-12-07T17:04:08.822Z",
+    "version": 1
   }
 }
