@@ -446,5 +446,19 @@
     "empreinte": "60956aeb0777e4decaee126f932f4dc591df03110e8e4e57f013ea01085a279f",
     "vu_le": "2026-12-07T17:04:08.822Z",
     "version": 1
+  },
+  "RSS-CNIL-e4f0b7af20": {
+    "id": "RSS-CNIL-e4f0b7af20",
+    "url": "https://www.cnil.fr/fr/paname",
+    "empreinte": "a06fefc05e1e4635ce76006972606b4b93dc71524a696375459d528ab430ad72",
+    "vu_le": "2026-12-08T16:46:58.261Z",
+    "version": 1
+  },
+  "RSS-SNAT-fcc8ffdc4c": {
+    "id": "RSS-SNAT-fcc8ffdc4c",
+    "url": "http://www.senat.fr/leg/ppl26-235.html",
+    "empreinte": "861343510f06f47a1ebb1d797f333acb6c2e9a22c561da0ff8be2087513fa651",
+    "vu_le": "2026-12-08T16:46:58.261Z",
+    "version": 1
   }
 }
