@@ -460,5 +460,40 @@
     "empreinte": "861343510f06f47a1ebb1d797f333acb6c2e9a22c561da0ff8be2087513fa651",
     "vu_le": "2026-12-08T16:46:58.261Z",
     "version": 1
+  },
+  "RSS-CERTFRANSSI-43f74c1ff0": {
+    "id": "RSS-CERTFRANSSI-43f74c1ff0",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+    "empreinte": "5e0445b664bdb6072f42416457e04bb349eab2e435c54efa250611fca4988b16",
+    "vu_le": "2026-12-09T18:59:58.138Z",
+    "version": 1
+  },
+  "RSS-CERTFRANSSI-f45df87bd0": {
+    "id": "RSS-CERTFRANSSI-f45df87bd0",
+    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+    "empreinte": "0044fe5170e9556205d1f15799d4538ed67251cd551fd8505a5279562abe50d0",
+    "vu_le": "2026-12-09T18:59:58.138Z",
+    "version": 1
+  },
+  "RSS-SNAT-9930093ab2": {
+    "id": "RSS-SNAT-9930093ab2",
+    "url": "http://www.senat.fr/leg/ppl26-247.html",
+    "empreinte": "5f3f0d225ff42a882942685bcd79fcb2b31a4867ce41eaa0914d1043313ed41f",
+    "vu_le": "2026-12-09T18:59:58.138Z",
+    "version": 1
+  },
+  "RSS-SNAT-03b50b7cf9": {
+    "id": "RSS-SNAT-03b50b7cf9",
+    "url": "http://www.senat.fr/leg/ppl26-241.html",
+    "empreinte": "ede74f2ef570911f825e33fd7b6c9990373491e53e9018b1df4116279a428fd5",
+    "vu_le": "2026-12-09T18:59:58.138Z",
+    "version": 1
+  },
+  "PAGE-ASSEMBLENATIONALE-982bcd02ac": {
+    "id": "PAGE-ASSEMBLENATIONALE-982bcd02ac",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/lutte_fraude_financiere_renforcer_securite_financiere_17e",
+    "empreinte": "6d8bb070139c7d52e9f31b5ec66345fbc0b451cd46b8b12a551ac54dba54c923",
+    "vu_le": "2026-12-09T18:59:58.138Z",
+    "version": 1
   }
 }
