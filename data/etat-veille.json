@@ -495,5 +495,26 @@
     "empreinte": "6d8bb070139c7d52e9f31b5ec66345fbc0b451cd46b8b12a551ac54dba54c923",
     "vu_le": "2026-12-09T18:59:58.138Z",
     "version": 1
+  },
+  "RSS-CNIL-ee4a7901a4": {
+    "id": "RSS-CNIL-ee4a7901a4",
+    "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+    "empreinte": "09b864a09badda5fc31169e23147becabc8dd9143aa30b6a62d705b873caef9e",
+    "vu_le": "2026-12-10T20:55:45.352Z",
+    "version": 1
+  },
+  "RSS-CERTFRANSSI-b9ff34a0ef": {
+    "id": "RSS-CERTFRANSSI-b9ff34a0ef",
+    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+    "empreinte": "4b86ca873832c484c54648232e3a82213d459b91038e8d43b2439d9ced870c7c",
+    "vu_le": "2026-12-10T20:55:45.352Z",
+    "version": 1
+  },
+  "RSS-CERTFRANSSI-7babbdae36": {
+    "id": "RSS-CERTFRANSSI-7babbdae36",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+    "empreinte": "10fd049640db77cac30eb9a83709a639aa714fdc6659d833772023f5760bca9b",
+    "vu_le": "2026-12-10T20:55:45.352Z",
+    "version": 1
   }
 }
