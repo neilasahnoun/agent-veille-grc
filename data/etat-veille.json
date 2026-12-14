@@ -523,5 +523,12 @@
     "empreinte": "d3bbfcb0e3b3367401781fd96f6787efb4a9569f8bfb6a7277cb101be712b370",
     "vu_le": "2026-12-11T22:00:06.763Z",
     "version": 1
+  },
+  "RSS-CERTFRANSSI-cdfe1c52f9": {
+    "id": "RSS-CERTFRANSSI-cdfe1c52f9",
+    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+    "empreinte": "96541d4e23143e66f5fdd1532a937cdc6dc36be2523884a2dd690ce7dd7276df",
+    "vu_le": "2026-12-14T22:44:45.223Z",
+    "version": 1
   }
 }
