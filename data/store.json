@@ -1,7 +1,27 @@
 {
-  "genere_le": "2026-12-16T01:15:16.998Z",
+  "genere_le": "2026-12-16T16:00:16.105Z",
   "organisation": "Hydréa",
   "signaux": [
+    {
+      "id": "RSS-SNAT-8297ca1527",
+      "titre": "Adaptation et modernisation des dispositions du CGCT en Polyn�sie fran�aise - texte de la commission N� 277",
+      "source": "Sénat",
+      "url": "http://www.senat.fr/leg/pjl26-277.html",
+      "date_publication": "Wed,16 Dec 2026 14:40:17 GMT",
+      "detecte_le": "2026-12-16T16:00:16.096Z",
+      "statut": "nouveau",
+      "extrait": "Adaptation et modernisation des dispositions du CGCT en Polyn�sie fran�aise - texte de la commission N� 277\nProjet de loi ratifiant l'ordonnance n� 2026-438 du 3 juin 2026 portant adaptation et modernisation des dispositions du code g�n�ral des collectivit�s territoriales applicables en Polyn�sie fran�aise : texte de la commission N� 277 d�pos� le 16 d�cembre 2026"
+    },
+    {
+      "id": "RSS-CERTFRANSSI-cdfe1c52f9",
+      "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+      "source": "CERT-FR (ANSSI)",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+      "date_publication": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "detecte_le": "2026-12-16T16:00:16.096Z",
+      "statut": "modifie",
+      "extrait": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)\nCe bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des..."
+    },
     {
       "id": "RSS-SNAT-053c9cb047",
       "titre": "Transparence et soutenabilit� du financement ferroviaire ultramarin - texte N� 183",
@@ -11,16 +31,6 @@
       "detecte_le": "2026-12-16T01:15:16.987Z",
       "statut": "nouveau",
       "extrait": "Transparence et soutenabilit� du financement ferroviaire ultramarin - texte N� 183\nProposition de loi visant � renforcer la transparence et la soutenabilit� du financement des infrastructures ferroviaires ultramarines : texte N� 183 de Mme Audrey B�LIM, d�pos� au S�nat le 20 novembre 2026"
-    },
-    {
-      "id": "RSS-CERTFRANSSI-cdfe1c52f9",
-      "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
-      "source": "CERT-FR (ANSSI)",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-      "date_publication": "Mon, 14 Dec 2026 00:00:00 +0000",
-      "detecte_le": "2026-12-14T22:44:45.223Z",
-      "statut": "nouveau",
-      "extrait": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)\nCe bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse de risques pour prioriser l'application..."
     },
     {
       "id": "RSS-SNAT-5bc336217f",

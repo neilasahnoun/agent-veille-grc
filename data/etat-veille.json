@@ -527,15 +527,22 @@
   "RSS-CERTFRANSSI-cdfe1c52f9": {
     "id": "RSS-CERTFRANSSI-cdfe1c52f9",
     "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-    "empreinte": "96541d4e23143e66f5fdd1532a937cdc6dc36be2523884a2dd690ce7dd7276df",
-    "vu_le": "2026-12-14T22:44:45.223Z",
-    "version": 1
+    "empreinte": "cf83c9a69c91b2fc851da9e5a535a63cb4fb9fc9f71d64472ef33dc9aa1778a3",
+    "vu_le": "2026-12-16T16:00:16.096Z",
+    "version": 2
   },
   "RSS-SNAT-053c9cb047": {
     "id": "RSS-SNAT-053c9cb047",
     "url": "http://www.senat.fr/leg/ppl26-183.html",
     "empreinte": "7394d3a92bb4e509d1c013cec00ef859f905bec18b46b2e55d6e3bc09d571441",
     "vu_le": "2026-12-16T01:15:16.987Z",
+    "version": 1
+  },
+  "RSS-SNAT-8297ca1527": {
+    "id": "RSS-SNAT-8297ca1527",
+    "url": "http://www.senat.fr/leg/pjl26-277.html",
+    "empreinte": "611d218411150f9071e050003394e86f90fdd11892e5ddceaf32132faec8305f",
+    "vu_le": "2026-12-16T16:00:16.096Z",
     "version": 1
   }
 }
