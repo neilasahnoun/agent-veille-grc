@@ -544,5 +544,19 @@
     "empreinte": "611d218411150f9071e050003394e86f90fdd11892e5ddceaf32132faec8305f",
     "vu_le": "2026-12-16T16:00:16.096Z",
     "version": 1
+  },
+  "RSS-CERTFRANSSI-1fe9bbce12": {
+    "id": "RSS-CERTFRANSSI-1fe9bbce12",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+    "empreinte": "d63cf291ed820c4c0a47784b36a008ad71feed1b41849e60e134b9fcb86f78ae",
+    "vu_le": "2026-12-17T11:43:09.073Z",
+    "version": 1
+  },
+  "PAGE-ASSEMBLENATIONALE-3bfe17fdfd": {
+    "id": "PAGE-ASSEMBLENATIONALE-3bfe17fdfd",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/constitutionnaliser_securite_sociale_et_sa_regle_or_financement_17e",
+    "empreinte": "40aa0a533ab4ed5386648d76dfe146ec32304368dff6aba356fc58f2c9e00e32",
+    "vu_le": "2026-12-17T11:43:09.073Z",
+    "version": 1
   }
 }

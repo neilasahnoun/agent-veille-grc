@@ -1,7 +1,27 @@
 {
-  "genere_le": "2026-12-16T16:00:16.105Z",
+  "genere_le": "2026-12-17T11:43:09.085Z",
   "organisation": "Hydréa",
   "signaux": [
+    {
+      "id": "PAGE-ASSEMBLENATIONALE-3bfe17fdfd",
+      "titre": "Constitutionnaliser la sécurité sociale et sa règle d’or de financement",
+      "source": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/constitutionnaliser_securite_sociale_et_sa_regle_or_financement_17e",
+      "date_publication": "",
+      "detecte_le": "2026-12-17T11:43:09.073Z",
+      "statut": "nouveau",
+      "extrait": "Constitutionnaliser la sécurité sociale et sa règle d’or de financement"
+    },
+    {
+      "id": "RSS-CERTFRANSSI-1fe9bbce12",
+      "titre": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+      "source": "CERT-FR (ANSSI)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+      "date_publication": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "detecte_le": "2026-12-17T11:43:09.073Z",
+      "statut": "nouveau",
+      "extrait": "Compromission de l'environnement de développement Redis (16 décembre 2026)\nLe 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf...."
+    },
     {
       "id": "RSS-SNAT-8297ca1527",
       "titre": "Adaptation et modernisation des dispositions du CGCT en Polyn�sie fran�aise - texte de la commission N� 277",
@@ -5772,7 +5792,7 @@
         "REQ-NIS2-021-11"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-16",
+      "echeance": "2027-03-17",
       "responsable": "DSI",
       "statut": "À lancer",
       "description": "REQ-POLITIQUE-FOURNISSEU-0S1-01 : Authentification multifacteur accès distant SCADA | REQ-NIS2-021-11 : MFA et communications sécurisées"
@@ -5789,7 +5809,7 @@
         "REQ-NIS2-021-12"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-16",
+      "echeance": "2027-03-17",
       "responsable": "Achats + RSSI",
       "statut": "À lancer",
       "description": "REQ-POLITIQUE-FOURNISSEU-0S1-02 : Clause de notification d'incident fournisseurs critiques | REQ-POLITIQUE-FOURNISSEU-0S1-03 : Audit annuel des fournisseurs critiques | REQ-POLITIQUE-FOURNISSEU-0S1-04 : Révocation des accès prestataires | REQ-NIS2-021-05 : Sécurité de la chaîne d'approvisionnement | REQ-NIS2-021-12 : Prise en compte des vulnérabilités fournisseurs"
@@ -5807,7 +5827,7 @@
         "REQ-NIS2-033-10"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-16",
+      "echeance": "2027-03-17",
       "responsable": "RSSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-001-03 : Gestion des risques et information | REQ-NIS2-004-01 : Exemption pour actes sectoriels équivalents | REQ-NIS2-021-01 : Mise en place de mesures de gestion des risques | REQ-NIS2-021-02 : Politiques d'analyse des risques et sécurité SI | REQ-NIS2-021-13 : Mesures correctives en cas de non-conformité | REQ-NIS2-033-10 : Mise en conformité des mesures de gestion des risques"
@@ -5820,7 +5840,7 @@
         "REQ-NIS2-021-06"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-16",
+      "echeance": "2027-03-17",
       "responsable": "RSSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-021-06 : Sécurité d'acquisition et des vulnérabilités"
@@ -5833,7 +5853,7 @@
         "REQ-NIS2-021-10"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-16",
+      "echeance": "2027-03-17",
       "responsable": "DSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-021-10 : Sécurité RH, contrôle d'accès et actifs"
@@ -5855,7 +5875,7 @@
         "REQ-NIS2-033-11"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-16",
+      "echeance": "2027-03-17",
       "responsable": "DSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-023-01 : Notification d'incident important | REQ-NIS2-023-02 : Notification aux destinataires des services | REQ-NIS2-023-03 : Signalement d'impact transfrontière | REQ-NIS2-023-04 : Communication sur les cybermenaces importantes | REQ-NIS2-023-05 : Soumission d'une alerte précoce | REQ-NIS2-023-06 : Soumission d'une notification d'incident | REQ-NIS2-023-07 : Fourniture d'un rapport intermédiaire | REQ-NIS2-023-08 : Soumission du rapport final d'incident | REQ-NIS2-023-09 : Rapports pour incident en cours | REQ-NIS2-033-11 : Information des personnes concernées en cas de menace"
@@ -5869,7 +5889,7 @@
         "REQ-NIS2-030-01"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-16",
+      "echeance": "2027-03-17",
       "responsable": "RSSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-029-04 : Notification de participation ou retrait d'accords de partage | REQ-NIS2-030-01 : Transmission de notifications volontaires"
@@ -5887,7 +5907,7 @@
         "REQ-NIS2-033-05"
       ],
       "priorite": "P2",
-      "echeance": "2027-06-16",
+      "echeance": "2027-06-17",
       "responsable": "Direction générale",
       "statut": "À lancer",
       "description": "REQ-NIS2-001-04 : Partage d'informations | REQ-NIS2-003-02 : Communication d'informations d'enregistrement | REQ-NIS2-020-01 : Approbation et supervision de la gestion des risques par la direction | REQ-NIS2-024-01 : Utilisation de produits et services certifiés | REQ-NIS2-032-04 : Responsabilité des dirigeants | REQ-NIS2-033-05 : Communication des politiques et informations"
@@ -5901,7 +5921,7 @@
         "REQ-NIS2-021-08"
       ],
       "priorite": "P2",
-      "echeance": "2027-06-16",
+      "echeance": "2027-06-17",
       "responsable": "RSSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-020-02 : Formation obligatoire de la direction et du personnel | REQ-NIS2-021-08 : Cyberhygiène et formation"
@@ -5914,7 +5934,7 @@
         "REQ-NIS2-033-04"
       ],
       "priorite": "P2",
-      "echeance": "2027-06-16",
+      "echeance": "2027-06-17",
       "responsable": "DSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-033-04 : Scans de sécurité"
@@ -5928,7 +5948,7 @@
         "REQ-NIS2-033-12"
       ],
       "priorite": "P3",
-      "echeance": "2027-12-16",
+      "echeance": "2027-12-17",
       "responsable": "Audit interne",
       "statut": "À lancer",
       "description": "REQ-NIS2-021-07 : Évaluation de l'efficacité des mesures | REQ-NIS2-033-12 : Mise en œuvre des recommandations d'audit"
@@ -5947,7 +5967,7 @@
         "REQ-NIS2-033-13"
       ],
       "priorite": "P3",
-      "echeance": "2027-12-16",
+      "echeance": "2027-12-17",
       "responsable": "Direction générale + Audit interne",
       "statut": "À lancer",
       "description": "REQ-NIS2-032-02 : Pouvoirs de supervision des autorités | REQ-NIS2-032-03 : Exécution des mesures correctives et injonctions | REQ-NIS2-033-06 : Accès aux données et documents | REQ-NIS2-033-07 : Preuves de mise en œuvre des politiques | REQ-NIS2-033-08 : Exécution des instructions contraignantes | REQ-NIS2-033-09 : Cessation des comportements illicites | REQ-NIS2-033-13 : Publicité des violations"
