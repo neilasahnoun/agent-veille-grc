@@ -471,9 +471,9 @@
   "RSS-CERTFRANSSI-f45df87bd0": {
     "id": "RSS-CERTFRANSSI-f45df87bd0",
     "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-    "empreinte": "0044fe5170e9556205d1f15799d4538ed67251cd551fd8505a5279562abe50d0",
-    "vu_le": "2026-12-09T18:59:58.138Z",
-    "version": 1
+    "empreinte": "600287dcdbb8b4087c93cc8225ba829c80ee8706e573577e8d5baafa563f58eb",
+    "vu_le": "2026-12-18T11:22:35.985Z",
+    "version": 2
   },
   "RSS-SNAT-9930093ab2": {
     "id": "RSS-SNAT-9930093ab2",
@@ -557,6 +557,27 @@
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/constitutionnaliser_securite_sociale_et_sa_regle_or_financement_17e",
     "empreinte": "40aa0a533ab4ed5386648d76dfe146ec32304368dff6aba356fc58f2c9e00e32",
     "vu_le": "2026-12-17T11:43:09.073Z",
+    "version": 1
+  },
+  "RSS-CERTFRANSSI-2441a44518": {
+    "id": "RSS-CERTFRANSSI-2441a44518",
+    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+    "empreinte": "a4015af769175e78ba0e33564d607b8acdad63008214bfac252018d42c6d8815",
+    "vu_le": "2026-12-18T11:22:35.985Z",
+    "version": 1
+  },
+  "RSS-CERTFRANSSI-2a5d3c3d2a": {
+    "id": "RSS-CERTFRANSSI-2a5d3c3d2a",
+    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+    "empreinte": "babe2e0f17de09d4ac74283d6182b17c09dd0835e17018df07e5e23ac3cbfeaf",
+    "vu_le": "2026-12-18T11:22:35.985Z",
+    "version": 1
+  },
+  "PAGE-ASSEMBLENATIONALE-45eecd2b96": {
+    "id": "PAGE-ASSEMBLENATIONALE-45eecd2b96",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/mineurs_reseaux_sociaux_2",
+    "empreinte": "0219dc389ad1815fe265db8712f333fc6f5822aecdfa7185fd60fe4f7045657f",
+    "vu_le": "2026-12-18T11:22:35.985Z",
     "version": 1
   }
 }
