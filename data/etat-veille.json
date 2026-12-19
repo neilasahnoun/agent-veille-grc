@@ -576,8 +576,22 @@
   "PAGE-ASSEMBLENATIONALE-45eecd2b96": {
     "id": "PAGE-ASSEMBLENATIONALE-45eecd2b96",
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/mineurs_reseaux_sociaux_2",
-    "empreinte": "0219dc389ad1815fe265db8712f333fc6f5822aecdfa7185fd60fe4f7045657f",
-    "vu_le": "2026-12-18T11:22:35.985Z",
+    "empreinte": "8666a7c977a7ba295e3bd707ba3d67e745a0adf0323c4de95dfa2d1ec57c79bb",
+    "vu_le": "2026-12-19T10:48:54.662Z",
+    "version": 2
+  },
+  "RSS-CNIL-6df983e2cc": {
+    "id": "RSS-CNIL-6df983e2cc",
+    "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+    "empreinte": "a7413e0f2abe492d4de90366709da288058b626501653c0496c47d665329a40f",
+    "vu_le": "2026-12-19T10:48:54.661Z",
+    "version": 1
+  },
+  "RSS-CERTFRANSSI-96952ee191": {
+    "id": "RSS-CERTFRANSSI-96952ee191",
+    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+    "empreinte": "a05eec68358d867dfcd4b532672e879f3f539c56f81c087b5dc157fe72752424",
+    "vu_le": "2026-12-19T10:48:54.661Z",
     "version": 1
   }
 }
