@@ -401,9 +401,9 @@
   "RSS-SNAT-4537339d19": {
     "id": "RSS-SNAT-4537339d19",
     "url": "http://www.senat.fr/leg/ppl26-191.html",
-    "empreinte": "5a388b0d0580f2512b3cf82cecde3dc78f05d9694e467b6d74e81390b53a4180",
-    "vu_le": "2026-12-01T23:55:24.071Z",
-    "version": 1
+    "empreinte": "a22a0fbd2160900b33b1e422aa5917d3655d2309337cb35893b9b89b8d384eac",
+    "vu_le": "2026-12-22T12:44:08.739Z",
+    "version": 2
   },
   "LF-JORFTEXT000055168068_01-01-2999": {
     "id": "LF-JORFTEXT000055168068_01-01-2999",
@@ -592,6 +592,20 @@
     "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
     "empreinte": "a05eec68358d867dfcd4b532672e879f3f539c56f81c087b5dc157fe72752424",
     "vu_le": "2026-12-19T10:48:54.661Z",
+    "version": 1
+  },
+  "RSS-SNAT-9eb1c1abc6": {
+    "id": "RSS-SNAT-9eb1c1abc6",
+    "url": "http://www.senat.fr/leg/ppl26-288.html",
+    "empreinte": "e4c04b3b065591adafd082a0f20b01c00445f9a911794ec9c220735d5c6c9cb8",
+    "vu_le": "2026-12-22T12:44:08.738Z",
+    "version": 1
+  },
+  "PAGE-ASSEMBLENATIONALE-490c8eb903": {
+    "id": "PAGE-ASSEMBLENATIONALE-490c8eb903",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/soutein_France_Ukraine_2026_agression_russe",
+    "empreinte": "1cb62fbc6cf1c5587471b6cdf8ead35c761ddca98cc63f235e06487fde3cac4e",
+    "vu_le": "2026-12-22T12:44:08.739Z",
     "version": 1
   }
 }
