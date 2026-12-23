@@ -607,5 +607,26 @@
     "empreinte": "1cb62fbc6cf1c5587471b6cdf8ead35c761ddca98cc63f235e06487fde3cac4e",
     "vu_le": "2026-12-22T12:44:08.739Z",
     "version": 1
+  },
+  "RSS-SNAT-fa09fcc284": {
+    "id": "RSS-SNAT-fa09fcc284",
+    "url": "http://www.senat.fr/leg/ppl26-026.html",
+    "empreinte": "72c81748e546a34d70c9180786769e01e3cbd17b6b21fce793c01cfbed1a2bc9",
+    "vu_le": "2026-12-23T12:21:52.405Z",
+    "version": 1
+  },
+  "RSS-SNAT-2902daf496": {
+    "id": "RSS-SNAT-2902daf496",
+    "url": "http://www.senat.fr/leg/ppl26-178.html",
+    "empreinte": "15056cbe19a8b37b93cdd2ce017537d4a67195c0d83bb936a7a6733a1ac348e2",
+    "vu_le": "2026-12-23T12:21:52.405Z",
+    "version": 1
+  },
+  "RSS-SNAT-7a944fcf1f": {
+    "id": "RSS-SNAT-7a944fcf1f",
+    "url": "http://www.senat.fr/leg/ppl26-022.html",
+    "empreinte": "bdc254e1ad8aee2062004c0037c71d1f9d07a3225f5e68f1f6f06329577c2fdb",
+    "vu_le": "2026-12-23T12:21:52.405Z",
+    "version": 1
   }
 }

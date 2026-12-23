@@ -1,7 +1,37 @@
 {
-  "genere_le": "2026-12-22T12:44:08.749Z",
+  "genere_le": "2026-12-23T12:21:52.415Z",
   "organisation": "Hydréa",
   "signaux": [
+    {
+      "id": "RSS-SNAT-7a944fcf1f",
+      "titre": "Boisement en zone libre - texte N� 22",
+      "source": "Sénat",
+      "url": "http://www.senat.fr/leg/ppl26-022.html",
+      "date_publication": "Wed,23 Dec 2026 02:07:38 GMT",
+      "detecte_le": "2026-12-23T12:21:52.405Z",
+      "statut": "nouveau",
+      "extrait": "Boisement en zone libre - texte N� 22\nProposition de loi d�finissant la distance minimale de recul de 100 m�tres � respecter pour un boisement en zone libre lorsque le fonds voisin est une habitation : texte N� 22 de M. Patrice JOLY, d�pos� au S�nat le 11 octobre 2026"
+    },
+    {
+      "id": "RSS-SNAT-2902daf496",
+      "titre": "Convention judiciaire d'int�r�t public et domaine de la cybercriminalit� - texte N� 178",
+      "source": "Sénat",
+      "url": "http://www.senat.fr/leg/ppl26-178.html",
+      "date_publication": "Wed,23 Dec 2026 02:07:38 GMT",
+      "detecte_le": "2026-12-23T12:21:52.405Z",
+      "statut": "nouveau",
+      "extrait": "Convention judiciaire d'int�r�t public et domaine de la cybercriminalit� - texte N� 178\nProposition de loi visant � �tendre la convention judiciaire d'int�r�t public au domaine de la cybercriminalit� : texte N� 178 de Mme Nad�ge HAVET, d�pos� au S�nat le 17 novembre 2026"
+    },
+    {
+      "id": "RSS-SNAT-fa09fcc284",
+      "titre": "Indemnisation des d�g�ts de grand gibier - texte N� 26",
+      "source": "Sénat",
+      "url": "http://www.senat.fr/leg/ppl26-026.html",
+      "date_publication": "Wed,23 Dec 2026 02:07:39 GMT",
+      "detecte_le": "2026-12-23T12:21:52.405Z",
+      "statut": "nouveau",
+      "extrait": "Indemnisation des d�g�ts de grand gibier - texte N� 26\nProposition de loi visant � r�former et � moderniser le r�gime d'indemnisation des d�g�ts de grand gibier : texte N� 26 de M. Laurent BURGOA, d�pos� au S�nat le 12 octobre 2026"
+    },
     {
       "id": "PAGE-ASSEMBLENATIONALE-490c8eb903",
       "titre": "Réaffirmation du soutien de la France à l’Ukraine, à sa souveraineté et à sa sécurité, face à la guerre d’agression de la Fédération de Russie",
@@ -5862,7 +5892,7 @@
         "REQ-NIS2-021-11"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-22",
+      "echeance": "2027-03-23",
       "responsable": "DSI",
       "statut": "À lancer",
       "description": "REQ-POLITIQUE-FOURNISSEU-0S1-01 : Authentification multifacteur accès distant SCADA | REQ-NIS2-021-11 : MFA et communications sécurisées"
@@ -5879,7 +5909,7 @@
         "REQ-NIS2-021-12"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-22",
+      "echeance": "2027-03-23",
       "responsable": "Achats + RSSI",
       "statut": "À lancer",
       "description": "REQ-POLITIQUE-FOURNISSEU-0S1-02 : Clause de notification d'incident fournisseurs critiques | REQ-POLITIQUE-FOURNISSEU-0S1-03 : Audit annuel des fournisseurs critiques | REQ-POLITIQUE-FOURNISSEU-0S1-04 : Révocation des accès prestataires | REQ-NIS2-021-05 : Sécurité de la chaîne d'approvisionnement | REQ-NIS2-021-12 : Prise en compte des vulnérabilités fournisseurs"
@@ -5897,7 +5927,7 @@
         "REQ-NIS2-033-10"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-22",
+      "echeance": "2027-03-23",
       "responsable": "RSSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-001-03 : Gestion des risques et information | REQ-NIS2-004-01 : Exemption pour actes sectoriels équivalents | REQ-NIS2-021-01 : Mise en place de mesures de gestion des risques | REQ-NIS2-021-02 : Politiques d'analyse des risques et sécurité SI | REQ-NIS2-021-13 : Mesures correctives en cas de non-conformité | REQ-NIS2-033-10 : Mise en conformité des mesures de gestion des risques"
@@ -5910,7 +5940,7 @@
         "REQ-NIS2-021-06"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-22",
+      "echeance": "2027-03-23",
       "responsable": "RSSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-021-06 : Sécurité d'acquisition et des vulnérabilités"
@@ -5923,7 +5953,7 @@
         "REQ-NIS2-021-10"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-22",
+      "echeance": "2027-03-23",
       "responsable": "DSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-021-10 : Sécurité RH, contrôle d'accès et actifs"
@@ -5945,7 +5975,7 @@
         "REQ-NIS2-033-11"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-22",
+      "echeance": "2027-03-23",
       "responsable": "DSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-023-01 : Notification d'incident important | REQ-NIS2-023-02 : Notification aux destinataires des services | REQ-NIS2-023-03 : Signalement d'impact transfrontière | REQ-NIS2-023-04 : Communication sur les cybermenaces importantes | REQ-NIS2-023-05 : Soumission d'une alerte précoce | REQ-NIS2-023-06 : Soumission d'une notification d'incident | REQ-NIS2-023-07 : Fourniture d'un rapport intermédiaire | REQ-NIS2-023-08 : Soumission du rapport final d'incident | REQ-NIS2-023-09 : Rapports pour incident en cours | REQ-NIS2-033-11 : Information des personnes concernées en cas de menace"
@@ -5959,7 +5989,7 @@
         "REQ-NIS2-030-01"
       ],
       "priorite": "P1",
-      "echeance": "2027-03-22",
+      "echeance": "2027-03-23",
       "responsable": "RSSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-029-04 : Notification de participation ou retrait d'accords de partage | REQ-NIS2-030-01 : Transmission de notifications volontaires"
@@ -5977,7 +6007,7 @@
         "REQ-NIS2-033-05"
       ],
       "priorite": "P2",
-      "echeance": "2027-06-22",
+      "echeance": "2027-06-23",
       "responsable": "Direction générale",
       "statut": "À lancer",
       "description": "REQ-NIS2-001-04 : Partage d'informations | REQ-NIS2-003-02 : Communication d'informations d'enregistrement | REQ-NIS2-020-01 : Approbation et supervision de la gestion des risques par la direction | REQ-NIS2-024-01 : Utilisation de produits et services certifiés | REQ-NIS2-032-04 : Responsabilité des dirigeants | REQ-NIS2-033-05 : Communication des politiques et informations"
@@ -5991,7 +6021,7 @@
         "REQ-NIS2-021-08"
       ],
       "priorite": "P2",
-      "echeance": "2027-06-22",
+      "echeance": "2027-06-23",
       "responsable": "RSSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-020-02 : Formation obligatoire de la direction et du personnel | REQ-NIS2-021-08 : Cyberhygiène et formation"
@@ -6004,7 +6034,7 @@
         "REQ-NIS2-033-04"
       ],
       "priorite": "P2",
-      "echeance": "2027-06-22",
+      "echeance": "2027-06-23",
       "responsable": "DSI",
       "statut": "À lancer",
       "description": "REQ-NIS2-033-04 : Scans de sécurité"
@@ -6018,7 +6048,7 @@
         "REQ-NIS2-033-12"
       ],
       "priorite": "P3",
-      "echeance": "2027-12-22",
+      "echeance": "2027-12-23",
       "responsable": "Audit interne",
       "statut": "À lancer",
       "description": "REQ-NIS2-021-07 : Évaluation de l'efficacité des mesures | REQ-NIS2-033-12 : Mise en œuvre des recommandations d'audit"
@@ -6037,7 +6067,7 @@
         "REQ-NIS2-033-13"
       ],
       "priorite": "P3",
-      "echeance": "2027-12-22",
+      "echeance": "2027-12-23",
       "responsable": "Direction générale + Audit interne",
       "statut": "À lancer",
       "description": "REQ-NIS2-032-02 : Pouvoirs de supervision des autorités | REQ-NIS2-032-03 : Exécution des mesures correctives et injonctions | REQ-NIS2-033-06 : Accès aux données et documents | REQ-NIS2-033-07 : Preuves de mise en œuvre des politiques | REQ-NIS2-033-08 : Exécution des instructions contraignantes | REQ-NIS2-033-09 : Cessation des comportements illicites | REQ-NIS2-033-13 : Publicité des violations"
